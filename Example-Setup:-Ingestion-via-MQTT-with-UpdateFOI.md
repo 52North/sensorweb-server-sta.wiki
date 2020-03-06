@@ -110,7 +110,7 @@ Note: Example payloads are provided below
 	]
 }
 ```
-##### PATCH "/Things"
+##### PATCH "/Things(MSGuenther)"
 ```
 	"properties": {
 		"updateFOI": "MSGuenter-Trip-02"
