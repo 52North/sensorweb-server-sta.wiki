@@ -21,3 +21,6 @@ The 52N STA therefore behaves the following way:
 #### [optional] automatic extension of FOI geometry (linked via id in Thing->properties) if Thing->Location changes. 
 * when `server.feature.updateFOI` is enabled and a Location is posted that is linked to a Thing which has a parameter called `updateFOI` that has the id of an FeatureOfInterest as value, the referenced FeatureOfInterest is automatically extended by the geometry of the Location.
 * This is used to capture data on moving Things, where the FOI is an ever expanding Linestring
+
+### [optional] allow additional encodingTypes for Sensor
+* when `server.feature.variableEncodingType` is enabled the checks for encodingType (standard only allows PDF and SensorML2 as encodingTypes) are bypassed.
