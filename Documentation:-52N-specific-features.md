@@ -24,3 +24,4 @@ The 52N STA therefore behaves the following way:
 
 #### [optional] allow additional encodingTypes for Sensor
 * when `server.feature.variableEncodingType` is enabled the checks for encodingType (standard only allows PDF and SensorML2 as encodingTypes) are bypassed.
+* Note: This only influences encodingType when SensorEntity is posted/patched directly, not when it is inserted nested inside a Datastream (deep insert)
