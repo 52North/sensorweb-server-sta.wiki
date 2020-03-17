@@ -25,3 +25,8 @@ The 52N STA therefore behaves the following way:
 #### [optional] allow additional encodingTypes for Sensor
 * when `server.feature.variableEncodingType` is enabled the checks for encodingType (standard only allows PDF and SensorML2 as encodingTypes) are bypassed.
 * Note: This only influences encodingType when SensorEntity is posted/patched directly, not when it is inserted nested inside a Datastream (deep insert)
+
+
+#### [optional] Trajectory DatasetType
+* when `server.feature.isMobile` is enabled and Thing->properties contains the property `"isMobile":true` all newly created Datasets are created with DatasetType `trajectory`.
+* This allows for Interoperability with Helgoland
