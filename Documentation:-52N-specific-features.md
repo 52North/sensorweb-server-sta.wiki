@@ -15,6 +15,9 @@ The 52N STA therefore behaves the following way:
 * Value of Datastream->phenomenonTime is ignored when Datastream is posted/updated
 * Datastream->phenomenonTime is automatically updated when related observations are added/removed/updated
 
+#### [optional] read-only Mode
+* by setting `server.feature.readOnly` the STA can be started in read-only Mode. All HTTP POST and PUT Requests will be dropped with HTTP Status 405, all MQTT Publish Messages will be dropped silently. 
+
 #### [optional] Customizable PUBLISHable MQTT topics
 * by setting `server.feature.mqttPublishTopics` the user can control which MQTT Topics are accepting publish messages (`Observations`-only in the standard)
 
