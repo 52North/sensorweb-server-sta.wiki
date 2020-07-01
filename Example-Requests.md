@@ -15,7 +15,7 @@
 
 ##### Request:
 
-`Datastreams?$expand=Observations($orderby=result asc;$top=1)`
+`/Datastreams?$expand=Observations($orderby=result asc;$top=1)`
 
 
 ## Get lowest Observation->result for a single Datastream
