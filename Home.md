@@ -1,4 +1,6 @@
-Welcome to the 52°North SensorThingsAPI wiki
+Welcome to the 52°North SensorThingsAPI Wiki.
+
+If you have any questions feel free to open an Issue or contact the [52N Sensorweb mailing list](https://52north.org/discuss/#mailing-lists).
 
 # Documentation
 - [Official Standard](https://www.ogc.org/standards/sensorthings)
