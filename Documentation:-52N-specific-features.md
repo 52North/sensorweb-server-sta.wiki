@@ -1,11 +1,14 @@
 ### This page lists all custom features that are available in the 52N SensorThingsAPI Implementation.
 ## Mandatory:
-#### SOS Interoperability
-* A [52North SOS](https://github.com/52North/sos) (since v5.0.0) can be run parallel to the STA using the same datasource and many entities are available in both platforms simulateously. Contact us for further information.
-* When POSTing an Observation with a parameter `samplingGeometry`, the samplingGeometry is added to the Observation and is available as samplingGeometry in the SOS Interface.
-
 #### User-defined @iot.id
 * When POSTing an entity, the user can supply a custom `@iot.id` by specifying it in the JSON payload. If no custom id is supplied, the server autogenerates an uuid.
+
+#### Restrictions on duplicate Observations
+* The combination of phenomenonTime+resultTime is restricted to be unique across all Observations observing the same Feature in a Datastream. This prevents insertion of duplicate Observations with different results for the same timestamp. (see also [Issue#120](https://github.com/52North/sensorweb-server-sta/issues/120))
+
+#### SOS+Helgoland API Interoperability
+* A [52North SOS](https://github.com/52North/sos) (since v5.0.0) can be run parallel to the STA using the same datasource and many entities are available in both platforms in parallel. Contact us for further information about this feature.
+* When POSTing an Observation with a parameter `samplingGeometry`, the samplingGeometry is added to the Observation and is available as samplingGeometry in the SOS Interface.
 
 #### Automatically update Datastream->phenomenonTime based on related observations
 The phenomenonTime is designed to represent the temporal boundaries of all Observations of the Datastream. Clients (e.g. Helgoland) rely on this information to be accurate, which is not given when Observations are added dynamically and e.g. the Datastream is not patched to reflect those changes.
