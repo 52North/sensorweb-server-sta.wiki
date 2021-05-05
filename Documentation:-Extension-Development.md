@@ -15,4 +15,6 @@ The profiles are loaded using Spring @Profile Annotations. The currently active 
 
 3. Implement custom @Components
 
-To implement a full dao persistence layer, start by implementing an `EntityServiceFactory` that provides the http/mqtt layers with a central point for requesting entity-specific services for data persistence/retrieval
+- To implement a full dao persistence layer, start by implementing an `EntityServiceFactory` that provides the http/mqtt layers with a central point for requesting entity-specific services for data persistence/retrieval
+
+- To adapt an existing layer include it in your dependencies and override/reimplement specific classes. The ProfileLoader from Step 2 makes sure that the new implementation is loaded instead of the old one.
