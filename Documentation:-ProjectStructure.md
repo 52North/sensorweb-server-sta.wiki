@@ -10,3 +10,4 @@ Short documentation of technicalities of this project (to be extended):
 - mqtt: Handling of MQTT Workflows
 - dao-postgres: Implementation of Persistence based on 52°North SensorWeb data model
 - dao-ufz: Adaption of dao-postgres, using UFZ Aggregata API for retrieval of Observations
+- dao-citsci: Extension of dao-postgres to include STA Citizen Science Extension (developed in cos4cloud project)
