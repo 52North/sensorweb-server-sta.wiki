@@ -2,7 +2,7 @@
 
 1. Create maven submodule
 
-The different STA Profiles (vanilla, citsci, ufzaggregata) are currently organized in different maven submodules. It is recommended to create a new submodule if major new functionality is to be added
+The different STA Profiles (vanilla, citsci, ufzaggregata) are currently organized in different maven submodules. It is recommended to create a new submodule if major new functionality is to be added. See [Module Documentation](https://github.com/52North/sensorweb-server-sta/wiki/Documentation:-ProjectStructure) for a overview about the existing modules
 
 2. Add Profile to loading routine
 
