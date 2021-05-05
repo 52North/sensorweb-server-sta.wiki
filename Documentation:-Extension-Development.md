@@ -8,9 +8,9 @@ The different STA Profiles (vanilla, citsci, ufzaggregata) are currently organiz
 
 The profiles are loaded using Spring @Profile Annotations. The currently active profile can be set in `application.yml`
 
-- To prevent default loading of the extension the `Application.java` needs to be adjusted to exclude any profile-specific packages:
+- To prevent default loading of the extension the `Application.java` needs to be adjusted to exclude any profile-specific packages in the default loading path:
 [Example](https://github.com/52North/sensorweb-server-sta/blob/4ebc9a9fbd9ba857155bebaeaba50d11358c0477/app/src/main/java/org/n52/sta/Application.java#L43)
-- The specific loading is then done by a profile-specific loader, e.g. this loader for ufzaggregata: [Example](https://github.com/52North/sensorweb-server-sta/blob/refactor/modularization/app/src/main/java/org/n52/sta/UFZAggregataLoader.java)
+- The loading of profile-specific components is then done by a profile-specific loader, e.g. this loader for ufzaggregata: [Example](https://github.com/52North/sensorweb-server-sta/blob/refactor/modularization/app/src/main/java/org/n52/sta/UFZAggregataLoader.java)
 
 
 3. Implement custom @Components
