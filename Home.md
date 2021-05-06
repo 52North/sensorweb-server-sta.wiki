@@ -13,8 +13,8 @@ If you have any questions feel free to open an Issue or contact the [52N Sensorw
 - [Ingestion-via-MQTT-with-UpdateFOI](https://github.com/52North/sensorweb-server-sta/wiki/Example-Setup:-Ingestion-via-MQTT-with-UpdateFOI)
 
 # Development Documentation
-- [Project Structure (Module Overview)](https://github.com/52North/sensorweb-server-sta/wiki/Documentation:-ProjectStructure)
-- [Extension Development](https://github.com/52North/sensorweb-server-sta/wiki/Documentation:-ExtensionDevelopment)
+- [Project Structure (Module Overview)](https://github.com/52North/sensorweb-server-sta/wiki/Documentation:-Project-Structure)
+- [Extension Development](https://github.com/52North/sensorweb-server-sta/wiki/Documentation:-Extension-Development)
 
 # Demo Servers
 tbd
