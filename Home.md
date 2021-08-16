@@ -8,6 +8,9 @@ If you have any questions feel free to open an Issue or contact the [52N Sensorw
 - [CitizenScience Extension](https://github.com/52North/sensorweb-server-sta/wiki/Documentation:-CitSci-Extension)
 - [UFZAggregata Extension](https://github.com/52North/sensorweb-server-sta/wiki/Documentation:-UFZAggregata-Extension)
 
+# Installation
+- WAR file in servlet container
+
 # Examples
 - [Example-Requests](https://github.com/52North/sensorweb-server-sta/wiki/Example-Requests)
 - [Ingestion-via-MQTT-with-UpdateFOI](https://github.com/52North/sensorweb-server-sta/wiki/Example-Setup:-Ingestion-via-MQTT-with-UpdateFOI)
