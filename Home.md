@@ -9,7 +9,7 @@ If you have any questions feel free to open an Issue or contact the [52N Sensorw
 - [UFZAggregata Extension](https://github.com/52North/sensorweb-server-sta/wiki/Documentation:-UFZAggregata-Extension)
 
 # Installation
-- WAR file in servlet container
+- [WAR file in servlet container](https://github.com/52North/sensorweb-server-sta/wiki/Installation:-WAR file in servlet container)
 
 # Examples
 - [Example-Requests](https://github.com/52North/sensorweb-server-sta/wiki/Example-Requests)
